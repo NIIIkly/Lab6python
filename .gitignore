@@ -1,0 +1,17 @@
+# venv
+Les/
+
+# python junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# data outputs (если преподаватель не требует их в репо)
+# раскомментируй, если хочешь исключить
+# data/employees.csv
+# data/employees.xlsx
+# charts/
+
+# system
+.DS_Store
